@@ -12,7 +12,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
-      - run: unzip TinyTap.zip && cd TinyTap && gradle assembleDebug
+      - run: unzip -o TinyTap-v3.zip && cd TinyTap && gradle assembleDebug
       - uses: actions/upload-artifact@v4
         with:
           name: TinyTap-apk
